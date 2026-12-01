@@ -1,0 +1,49 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "luminar",
+  "title": "Luminar",
+  "description": "Search and open Luminar tools, views and actions from Raycast",
+  "icon": "extension-icon.png",
+  "author": "shvydkyi",
+  "platforms": [
+    "macOS"
+  ],
+  "categories": [
+    "Productivity"
+  ],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "search-luminar",
+      "title": "Search Luminar",
+      "subtitle": "Luminar",
+      "description": "Find a Luminar tool, view or action and open it",
+      "mode": "view"
+    }
+  ],
+  "tools": [],
+  "dependencies": {
+    "@raycast/api": "^2.14.1",
+    "@raycast/utils": "^2.2.7"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.2.0",
+    "@types/node": "26.6.5",
+    "@types/react": "19.3.0",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.1",
+    "typescript": "^6.0.3"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "prepublishOnly": "echo \"\\n\\nIt seems like you are trying to publish the Raycast extension to npm.\\n\\nIf you did intend to publish it to npm, remove the \\`prepublishOnly\\` script and rerun \\`npm publish\\` again.\\nIf you wanted to publish it to the Raycast Store instead, use \\`npm run publish\\` instead.\\n\\n\" && exit 1",
+    "publish": "npx @raycast/api@latest publish",
+    "check-luminar": "esbuild scripts/check-luminar.ts --bundle --platform=node --log-level=error --alias:@raycast/api=./scripts/raycast-stub.cjs --outfile=node_modules/.cache/check-luminar.js && node node_modules/.cache/check-luminar.js",
+    "check-items": "esbuild scripts/check-items.ts --bundle --platform=node --log-level=error --alias:@raycast/api=./scripts/raycast-stub.cjs --outfile=node_modules/.cache/check-items.js && node node_modules/.cache/check-items.js",
+    "harvest-controls": "esbuild scripts/harvest-controls.ts --bundle --platform=node --log-level=error --alias:@raycast/api=./scripts/raycast-stub.cjs --outfile=node_modules/.cache/harvest/run.js && node node_modules/.cache/harvest/run.js"
+  }
+}

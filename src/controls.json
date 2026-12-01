@@ -1,0 +1,189 @@
+{
+  "MPLayerProperties": {
+    "": ["Opacity", "Normal"]
+  },
+  "MPCropToolFilter": {
+    "": ["Ratio", "Original", "Composition ᴬᴵ", "Horizon Alignment", "Rotate & Flip", "Apply"]
+  },
+  "DenoiseAI": {
+    "": ["Sharpness", "Luminosity Denoise", "Details", "Low", "Middle", "High"]
+  },
+  "DeblurAI": {
+    "": ["Universal", "Low", "Middle", "High"]
+  },
+  "DefaultEffects": {
+    "": ["Auto Adjust"],
+    "Light": ["Smart Contrast", "Shadows", "Exposure", "Highlights"],
+    "Blacks & Whites": ["Whites", "Blacks"],
+    "Color": ["White Balance", "Saturation", "Temperature", "Tint", "Vibrance"],
+    "Sharpness": ["Sharpen", "Radius", "Masking"],
+    "Noise Reduction": ["Luminosity", "Boost"],
+    "Optics": ["Devignette Midpoint", "Devignette", "Lens Distortion"],
+    "Transform": ["Vertical", "Aspect", "Horizontal"]
+  },
+  "AIEnhanceAdjustmentLayer": {
+    "": ["Accent ᴬᴵ", "Sky Enhancer ᴬᴵ"]
+  },
+  "ERASE": {},
+  "AIStructureEffect": {
+    "": ["Boost", "Amount"]
+  },
+  "ExtendedColorAdjustmentLayer": {
+    "": ["Remove Color Cast", "Vibrance", "Saturation"],
+    "HSL": ["Green", "Hue Shift", "Purple", "Blue", "Red", "Orange", "Magenta", "Cyan", "Yellow"]
+  },
+  "BWChannels_v1_Effect": {
+    "": ["Green", "Magenta", "Red", "Cyan", "Yellow", "Blue"]
+  },
+  "DetailsEnhancerAdjustmentLayer": {
+    "": ["Small Details", "Medium Details", "Large Details", "Sharpen"],
+    "Details Masking": ["Details Protection"],
+    "Sharpening Masking": ["Masking", "Radius"]
+  },
+  "DenoiseLaplacianEffect": {
+    "": ["Boost", "Color", "Luminosity"]
+  },
+  "VignetteAdjustmentLayer": {
+    "": ["Amount", "Size"],
+    "Advanced Settings": ["Mode", "Inner Light", "Feather", "Roundness"]
+  },
+  "SkyReplacementAdjustmentLayer": {
+    "": ["For This Photo"],
+    "Sky Orientation": ["Horizontal Position", "Horizon Position", "Vertical Position"],
+    "Mask Refinement": ["Close Gaps", "Fix Details", "Global"],
+    "Scene Relighting": ["Relight Strength", "Relight Human", "Relight Saturation"],
+    "Reflection": ["Reflection Amount", "Water Blur"],
+    "Sky Adjustments": ["Atmospheric Haze", "Grain", "Defocus", "Brightness", "Warmth"]
+  },
+  "SunLightRaysAdjustmentLayer": {
+    "": ["Penetration", "Sunrays Length", "Overall Look", "Amount"],
+    "Sun Settings": ["Sun Radius", "Sun Glow Radius", "Sun Glow Amount"],
+    "Rays Settings": ["Number of Sunrays", "Randomize"],
+    "Warmth": ["Sunrays Warmth", "Sun Warmth"]
+  },
+  "BlueHourEffect": {
+    "": ["Choose Preset", "Mauve", "Amount", "Exposure"],
+    "Sky": ["Temperature", "Tint"],
+    "Dawn": ["Tint", "Size", "Temperature", "Exposure", "Amount"],
+    "Scene": ["Feathering", "Relight Human", "Saturation", "Shade"],
+    "Water Reflection": ["Blur", "Amount"],
+    "Mask Refinement": ["Blur", "Sky Horizon", "Fix Gaps", "Sky Global"]
+  },
+  "AIFogEffect": {
+    "": ["Depth", "Amount", "Lightness", "Mode"]
+  },
+  "LandscapeEnhancerAdjustmentLayer": {
+    "": ["Dehaze", "Foliage Hue", "Foliage Enhancer", "Golden Hour"]
+  },
+  "WaterAIEffect": {
+    "": ["Contrast", "Green", "Brightness", "Blue", "Amount", "Original Color"],
+    "Refine Area": ["Size", "Softness", "Strength", "Depth", "Mask Feather"]
+  },
+  "DepthVolumeEffect": {
+    "": ["Warmth", "Softness", "Amount"],
+    "Advanced Settings": ["Brightness Near", "Brightness Far", "Warmth Near", "Warmth Far"]
+  },
+  "ColorTransferEffect": {
+    "": ["Luminosity Intensity", "Transition Smoothing", "Color Smoothing", "Amount", "Color Intensity"]
+  },
+  "MagicLightsEffect": {
+    "Brush Control": [
+      "Brush Size",
+      "Number of Beams",
+      "Brightness",
+      "Size",
+      "Rotation",
+      "Intensity",
+      "Beam Width",
+      "Clearness",
+      "Glow"
+    ]
+  },
+  "ComplexBleachAdjustmentLayer": {
+    "": ["Amount", "Local Contrast"],
+    "Brightness & Saturation": ["Saturation", "Brightness"]
+  },
+  "LUTMappingEffect": {
+    "": ["Amount", "Saturation", "Contrast"]
+  },
+  "ColorToningAdjustmentLayer": {
+    "": ["Amount", "Saturation", "Hue", "Balance"]
+  },
+  "FadeEffect": {
+    "": ["Vividness", "Contrast", "Fade", "Amount"],
+    "Color Toning": ["Range", "Hue", "Saturation"]
+  },
+  "NewNeonLightEffect": {
+    "": ["Amount"],
+    "Style": ["Whiteness", "Spread", "Hue", "Atmosphere"]
+  },
+  "ImageRadianceAdjustmentLayer": {
+    "": ["Amount", "Smoothness", "Shadows"],
+    "Colorize": ["Warmth", "Saturation"]
+  },
+  "GlowOrtonAdjustmentLayer": {
+    "": ["Amount", "Type"],
+    "Advanced Settings": ["Softness", "Contrast", "Brightness", "Warmth"]
+  },
+  "BlurEffect": {
+    "": ["Gaussian", "Motion", "Twisted", "Tilt-shift", "Angle", "Amount"]
+  },
+  "GrainNewAdjustmentLayer": {
+    "": ["Amount"],
+    "Size & Roughness": ["Roughness", "Size"]
+  },
+  "AIFaceDepthEffect": {
+    "": ["Brightness", "Light Contrast", "Smoothness", "Light Customization", "Hue", "Depth", "Saturation", "Amount"]
+  },
+  "AIBokehNewEffect": {
+    "": ["Blur", "Focus Distance"]
+  },
+  "FaceEnhancer_vn0_EffectNew": {
+    "": ["Slim Face", "Face Light"],
+    "Eyes": [
+      "Red Eye Removal",
+      "Enlarge Eyes",
+      "Dark Circles Removal",
+      "Eye Whitening",
+      "Eye Enhancer",
+      "Improve Eyebrows",
+      "Iris Flare",
+      "Iris",
+      "Iris Visibility"
+    ],
+    "Mouth": ["Teeth Whitening", "Lips Darkening", "Lips Saturation", "Lips Redness"]
+  },
+  "SkinSmoothEffect": {
+    "": ["Shine Removal", "Face Smoothing", "Blemish Removal", "Body Smoothing"]
+  },
+  "SlimPeople_vn0_Effect": {
+    "": ["Abdomen", "Shape"]
+  },
+  "HighKeyAdjustmentLayer": {
+    "": ["Amount", "Dynamic High Key", "Blacks", "Standard High Key"],
+    "Advanced Settings": ["Saturation", "Contrast", "Glow"]
+  },
+  "ProContrastAdjustmentLayer": {
+    "": [
+      "Highlights Contrast",
+      "Midtones Contrast",
+      "Shadows Balance",
+      "Highlights Balance",
+      "Shadows Contrast",
+      "Midtones Balance"
+    ]
+  },
+  "ColorEnhancerAdjustmentLayer": {
+    "": ["Warmth", "Brilliance"],
+    "Color Contrast": ["Hue", "Amount"],
+    "Split Color Warmth": ["Warm", "Cool"],
+    "Color Balance": ["Cyan-Red", "Magenta-Green", "Yellow-Blue"]
+  },
+  "DodgeAndBurnEffect": {
+    "": ["Amount"],
+    "Brush Control": ["Size", "Softness", "Strength"]
+  },
+  "CLONE": {
+    "": ["Size", "Softness", "Strength"]
+  }
+}
